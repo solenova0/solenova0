@@ -59,10 +59,9 @@ I also do **UI/UX design** and **AI training work** (model evaluation, prompt en
 
 | Role | Organization | Period | Highlights |
 |---|---|---|---|
-| **Backend Engineer Intern** (Developer 2) | OneHR Solutions PLC | `[Start – End]` | • Built authentication for 5 organizational roles<br>• Automated background services: probation tracking, contract expiry, and KPIs<br>• Implemented device fingerprinting for mobile attendance |
-| **Software Engineer Intern** | Eskalate LLC | Jul 2023 – Sep 2023 | • Frontend and backend project work |
-| **Intern** | Orient Technology | `[Start – End]` | `[Add responsibilities]` |
-| **Freelance Software Engineer** | Upwork | `[Start – Present]` | `[Add notable client work]` |
+| **Backend Engineer Intern** • Built authentication for 5 organizational roles<br>• Automated background services: probation tracking, contract expiry, and KPIs<br>• Implemented device fingerprinting for mobile attendance |
+| **Software Engineer Intern**• Frontend and backend project work |
+| **Freelance Software Engineer** | Upwork |
 
 ---
 
